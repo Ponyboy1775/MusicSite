@@ -1,0 +1,27 @@
+:root { --purple:#a83cff; --deep:#08060b; --line:#66318b; --muted:#cbbfd2; }
+* { box-sizing:border-box; }
+html { scroll-behavior:smooth; }
+body { margin:0; color:#f7f1f8; background:radial-gradient(ellipse at 50% 0%,#281239 0,#08060b 58%); font-family:Georgia,"Times New Roman",serif; line-height:1.65; }
+a { color:inherit; }
+.site-header { display:flex; align-items:center; justify-content:space-between; gap:1rem; padding:1rem clamp(1rem,5vw,4rem); border-bottom:1px solid var(--line); background:#070509; }
+.brand { color:#b45aff; font-size:clamp(1.5rem,4vw,2.5rem); font-weight:900; letter-spacing:.04em; text-decoration:none; text-shadow:2px 2px 0 #41116a; }
+nav { display:flex; flex-wrap:wrap; gap:.5rem; }
+nav a,.button { display:inline-block; padding:.55rem 1rem; border:1px solid var(--purple); color:#fff; background:#160d20; text-decoration:none; transition:.2s; }
+nav a:hover,nav a[aria-current="page"],.button:hover { background:#6622a0; }
+.hero { min-height:440px; display:grid; align-items:center; padding:clamp(2rem,7vw,5rem); background:linear-gradient(90deg,rgba(5,3,8,.94),rgba(5,3,8,.57) 50%,rgba(5,3,8,.18)),url("black-sabbath-hero.jpg") center/cover no-repeat; border-bottom:2px solid var(--line); }
+.hero-copy { max-width:550px; }
+.kicker { color:#c78aff; text-transform:uppercase; letter-spacing:.2em; font-size:.85rem; }
+h1 { margin:.3rem 0 1rem; font-size:clamp(2.5rem,6vw,5rem); line-height:1.04; }
+h2 { color:#e4c8ff; line-height:1.2; }
+.hero p { color:#eee5f2; font-size:1.2rem; }
+.content { width:min(1100px,92%); margin:2.5rem auto; }
+.grid { display:grid; grid-template-columns:1.1fr .9fr; gap:2rem; align-items:center; }
+.panel { padding:clamp(1.2rem,3vw,2rem); border:1px solid #4d2866; background:rgba(21,16,29,.9); box-shadow:0 12px 35px #0008; }
+.feature-image { display:block; width:100%; border:2px solid #7b3ca4; box-shadow:0 0 24px #6d2a9b55; }
+.button-row { display:flex; flex-wrap:wrap; gap:.8rem; margin-top:1.4rem; }
+.song-list { list-style:none; padding:0; margin:1.2rem 0; counter-reset:song; }
+.song-list li { position:relative; counter-increment:song; margin:.45rem 0; padding:.7rem .8rem .7rem 3.2rem; border-left:3px solid var(--purple); background:#21152b; }
+.song-list li::before { content:counter(song,decimal-leading-zero); position:absolute; left:.85rem; color:#c78aff; font-weight:bold; }
+.note { color:var(--muted); font-size:.95rem; }
+footer { margin-top:3rem; padding:1.5rem; border-top:1px solid var(--line); background:#070509; color:#bbaec4; text-align:center; }
+@media(max-width:720px) { .site-header{align-items:flex-start;flex-direction:column}.grid{grid-template-columns:1fr}.hero{min-height:380px;background-position:58% center} }
